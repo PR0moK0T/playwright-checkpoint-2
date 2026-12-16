@@ -1,0 +1,56 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - heading "Hexlet Store" [level=1] [ref=e5]
+      - navigation [ref=e6]:
+        - list [ref=e7]:
+          - listitem [ref=e8]:
+            - link "Store" [ref=e9] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e10]:
+            - link "Cart" [active] [ref=e11] [cursor=pointer]:
+              - /url: /cart
+            - generic [ref=e12]: "1"
+          - button "Language" [ref=e14] [cursor=pointer]
+  - generic [ref=e15]:
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - heading "Order placed successfully" [level=5] [ref=e19]
+        - button "Close" [ref=e20] [cursor=pointer]
+      - list [ref=e21]:
+        - listitem [ref=e22]:
+          - heading "Red Lipstick" [level=6] [ref=e23]
+          - generic [ref=e24]: "1"
+          - text: 11.41$
+      - generic [ref=e25]: "Total: 11.41 $"
+      - button "Close" [ref=e27] [cursor=pointer]
+    - generic [ref=e30]:
+      - generic [ref=e31]:
+        - button "Clear cart" [ref=e32] [cursor=pointer]
+        - link "Continue shopping" [ref=e33] [cursor=pointer]:
+          - /url: /
+      - generic [ref=e34]: "Total: 11.41 $"
+    - generic [ref=e37]:
+      - button "Checkout" [ref=e38] [cursor=pointer]
+      - list [ref=e39]:
+        - link "Red Lipstick 91 qty. 1 12.99$ Delete 11.41$" [ref=e40] [cursor=pointer]:
+          - /url: /products/4
+          - listitem [ref=e41]:
+            - generic [ref=e42]:
+              - heading "Red Lipstick" [level=6] [ref=e43]
+              - generic [ref=e44]: 91 qty.
+            - generic [ref=e45]: "1"
+            - generic [ref=e46]:
+              - generic [ref=e47]: 12.99$
+              - button "Delete" [ref=e48]
+              - generic [ref=e49]: 11.41$
+  - contentinfo [ref=e50]:
+    - generic [ref=e51]:
+      - text: created by
+      - link "Hexlet" [ref=e52] [cursor=pointer]:
+        - /url: https://ru.hexlet.io
+      - paragraph [ref=e53]: version 1
+```
